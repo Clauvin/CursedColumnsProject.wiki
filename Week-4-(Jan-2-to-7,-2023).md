@@ -31,3 +31,8 @@ But honestly, it's too much engineering at this point. And of course, we can pol
 So, ok, a basic game loop, that will be replaced later for a loop system.
 
 ...did the UML, and for sure will have to update and fix it later, but it helps to make the system clear.
+
+And DataManager is working now. Baby steps, but of small steps we are here now.
+
+**Time Worked:** 2 hours.
+**Procrastination:** 0 minutes.
