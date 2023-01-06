@@ -12,3 +12,10 @@ Ok, tomorrow, time to plan how the game loop will happen, enough polishing alrea
 
 **Time Worked:** 1 hour.
 **Procrastination:** 0 minutes.
+
+## Jan 5, 2002
+
+Not much to say - some basic planning of the game's next steps.
+
+**Time Worked:** 1 hour.
+**Procrastination:** 0 minutes.
