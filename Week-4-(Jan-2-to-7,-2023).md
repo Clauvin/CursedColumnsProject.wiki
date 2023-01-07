@@ -43,5 +43,5 @@ As it seems, Unity has an improved Input Manager as a package, and... the jury i
 
 Pause system is starting to work - that said, I will have to check if there's an FPS package tomorrow.
 
-**Time Worked:** 2 hours.
+**Time Worked:** 1 hour 30 minutes.
 **Procrastination:** 0 minutes.
