@@ -36,3 +36,12 @@ And DataManager is working now. Baby steps, but of small steps we are here now.
 
 **Time Worked:** 2 hours.
 **Procrastination:** 0 minutes.
+
+## Jan 7, 2023
+
+As it seems, Unity has an improved Input Manager as a package, and... the jury is still deciding about it. Definitively better than the previous one in a few things (as configuring how inputs work for multiple input systems), at least.
+
+Pause system is starting to work - that said, I will have to check if there's an FPS package tomorrow.
+
+**Time Worked:** 2 hours.
+**Procrastination:** 0 minutes.
