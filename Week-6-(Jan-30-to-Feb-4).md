@@ -18,5 +18,7 @@ Did not work.
 
 Fixed. There was an Assembly at the Script folder, that did not reference the Addressables, or ResourceManager. Adding references to both DLLs fixed it.
 
-**Time Programming:** 4 hours.
+Addressables are finally being loaded.
+
+**Time Programming:** 5 hours.
 **Procrastination:** 
