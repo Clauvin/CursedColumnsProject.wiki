@@ -20,5 +20,7 @@ Fixed. There was an Assembly at the Script folder, that did not reference the Ad
 
 Addressables are finally being loaded.
 
-**Time Programming:** 5 hours.
-**Procrastination:** 
+Right, they aren't. Anyway, have to create tests and fix what's broken when I continue.
+
+**Time Programming:** 6 hours 50 minutes.
+**Procrastination:** 15 minutes.
