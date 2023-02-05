@@ -8,7 +8,7 @@ And now the tile system works :D But it's drawn wrong. -_-
 
 Ok, figured out what's going on.
 
-Time to refactor the code and create tests where they should exist.
+Time to refactor the code and create tests where they should exist. Refactoring, I can start today at least.
 
 **Time Programming:** 3 hours 30 minutes.
 **Procrastination:** 45 minutes.
