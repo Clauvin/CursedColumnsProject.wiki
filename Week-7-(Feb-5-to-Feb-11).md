@@ -5,3 +5,8 @@
 Time to figure out why Addressables aren't loading properly. Ok, the reason is simple, Addressables are loaded assynchronously. Which means that I have to set them to be loaded, then wait until they are, and then do the rest.
 
 And now the tile system works :D But it's drawn wrong. -_-
+
+Ok, figured out what's going on.
+
+**Time Programming:** 3 hours 30 minutes.
+**Procrastination:** 45 minutes.
