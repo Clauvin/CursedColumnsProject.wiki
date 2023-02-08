@@ -12,3 +12,12 @@ Time to refactor the code and create tests where they should exist. Refactoring,
 
 **Time Programming:** 3 hours 30 minutes.
 **Procrastination:** 45 minutes.
+
+## Feb 8
+
+A bit a day makes the code be finished, so let's go.
+
+Tests for DataManager made.
+
+**Time Programming:** 30 minutes.
+**Procrastination:** 0 minutes.
