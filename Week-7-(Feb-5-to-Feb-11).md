@@ -21,3 +21,12 @@ Tests for DataManager made.
 
 **Time Programming:** 30 minutes.
 **Procrastination:** 0 minutes.
+
+## Feb 9
+
+Keeping the philosophy of "a bit a day", time to continue.
+
+Spawn system is halfway done, tomorrow will add movement to the block, and hopefully the end of the spawning system. Then, more tests.
+
+**Time Programming:** 1 hour 10 minutes.
+**Procrastination:** 0 minutes.
