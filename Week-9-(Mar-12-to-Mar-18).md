@@ -4,7 +4,7 @@
 
 Moving blocks, and pausing and unpausing the game.
 
-And done. Next step is adding tests for the created code.
+And done. Tests started, should end at the next days.
 
-**Time Programming:** 1 hour 5 minutes
+**Time Programming:** 2 hours.
 **Procrastination:** 0 minutes.
