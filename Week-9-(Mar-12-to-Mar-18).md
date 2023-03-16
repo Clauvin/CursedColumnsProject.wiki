@@ -4,5 +4,7 @@
 
 Moving blocks, and pausing and unpausing the game.
 
-**Time Programming:** 
-**Procrastination:**
+And done. Next step is adding tests for the created code.
+
+**Time Programming:** 1 hour 5 minutes
+**Procrastination:** 0 minutes.
