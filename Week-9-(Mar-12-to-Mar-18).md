@@ -8,3 +8,10 @@ And done. Tests started, should end at the next days.
 
 **Time Programming:** 2 hours.
 **Procrastination:** 0 minutes.
+
+## Mar 18
+
+Testing.
+
+**Time Programming:** 2 hours.
+**Procrastination:** 0 minutes.
