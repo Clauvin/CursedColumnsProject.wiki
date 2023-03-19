@@ -27,3 +27,14 @@ This... should work? Have to test it, will do it later today.
 
 **Time Programming:** 2 hours 45 minutes.
 **Procrastination:** 0 minutes.
+
+## Still Mar 19
+
+Testing the algorithm, manually. It seems to work, but dynamic programming looks like a better answer here - or at least, a way - dynamic or otherwise - to make the code pass faster through already checked blocks.
+
+Ok, definitively we can make it better. Maybe... ok, this is a bit insane buuut... you know what? Memory is not a problem, usually. Processing is. So let's spend three extra Tilemaps on each game scene match check: one for verticals, one for horizontal and one for diagonals. If I'm using those extra Tilemaps to cut down blocks already seen for specific cases, I can speed up the process.
+
+And that's it for today. Some would say that yeah, I'm optimizing something that I could optimize later, but this is going to be done a lot, so yeah, some optimization here is important.
+
+**Time Programming:** 30 min.
+**Procrastination:** 0 minutes.
