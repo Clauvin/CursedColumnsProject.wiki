@@ -38,3 +38,9 @@ And that's it for today. Some would say that yeah, I'm optimizing something that
 
 **Time Programming:** 30 min.
 **Procrastination:** 0 minutes.
+
+## Mar 22
+
+Well, it has been a very atypical day - I planned to use the day to program but... yeah, figures. At least I adjusted the wiki pages. Also, I will need two extra tilesets for diagonals instead of one.
+
+Tomorrow, I will program by morning for sure.
