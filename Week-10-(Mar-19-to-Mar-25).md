@@ -58,5 +58,7 @@ Part of it, done. The code already returns MatchSets. Still have to add code reg
 
 Back to it. Aaaaaaaaaaaaaaaand it seems that I don't have an easy way to just copy the tilemaps... so I will have to check on this tomorrow. Maybe I could instead add tiles to the check tilemaps and check if they ARE there, if they are, stop?
 
-**Time Programming:** 1 hour.
+Nice, calling a new Tilemap() does NOT create a new Tilemap. .-. TOMORROW IS A NEW DAY, when I will fix this bug.
+
+**Time Programming:** 1 hour 30 minutes.
 **Procrastination:** 15 minutes.
