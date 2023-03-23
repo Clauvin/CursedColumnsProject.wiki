@@ -53,3 +53,10 @@ Part of it, done. The code already returns MatchSets. Still have to add code reg
 
 **Time Programming:** 2 hours.
 **Procrastination:** 0 minutes.
+
+## Still Mar 23
+
+Back to it. Aaaaaaaaaaaaaaaand it seems that I don't have an easy way to just copy the tilemaps... so I will have to check on this tomorrow. Maybe I could instead add tiles to the check tilemaps and check if they ARE there, if they are, stop?
+
+**Time Programming:** 1 hour.
+**Procrastination:** 15 minutes.
