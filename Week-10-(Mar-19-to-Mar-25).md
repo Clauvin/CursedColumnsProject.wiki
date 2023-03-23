@@ -44,3 +44,12 @@ And that's it for today. Some would say that yeah, I'm optimizing something that
 Well, it has been a very atypical day - I planned to use the day to program but... yeah, figures. At least I adjusted the wiki pages. Also, I will need two extra tilesets for diagonals instead of one.
 
 Tomorrow, I will program by morning for sure.
+
+## Mar 23
+
+Right, time to iterate on the match check code... and yeah, I will need a proper class for this.
+
+Part of it, done. The code already returns MatchSets. Still have to add code regarding the tilesets and to store the matchsets. Maybe will be able to do it today.
+
+**Time Programming:** 2 hours.
+**Procrastination:** 0 minutes.
