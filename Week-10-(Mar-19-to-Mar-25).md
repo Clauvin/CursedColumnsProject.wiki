@@ -62,3 +62,7 @@ Nice, calling a new Tilemap() does NOT create a new Tilemap. .-. TOMORROW IS A N
 
 **Time Programming:** 1 hour 30 minutes.
 **Procrastination:** 15 minutes.
+
+## Mar 25
+
+Let's fix the Tilemap bug? Let's. The solution is to not create the new Tilemaps by code, but to have them stored at start.
