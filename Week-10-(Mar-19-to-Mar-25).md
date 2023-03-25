@@ -66,3 +66,10 @@ Nice, calling a new Tilemap() does NOT create a new Tilemap. .-. TOMORROW IS A N
 ## Mar 25
 
 Let's fix the Tilemap bug? Let's. The solution is to not create the new Tilemaps by code, but to have them stored at start.
+
+Ok, code fixed - I'm getting the matches, without any issues. So, next step? Writing tests for the whole thing.
+
+But... I'm sleepy, and I always remember myself: programming when sleepy is a recipe to add bugs to your code. So, that's it for today. Tomorrow: a lot of tests for BlockMatchChecker (not hard to do, basically test functions, test checks with a preset tileset, etc).
+
+**Time Programming:** 1 hour.
+**Procrastination:** 15 minutes.
