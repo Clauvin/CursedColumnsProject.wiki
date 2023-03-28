@@ -21,3 +21,5 @@ Done, and now, block gravity. Or better, block gravity, after lunch.
 **Procastinating:** 0 minutes.
 
 ## Still Mar 28
+
+Ok, block gravity... we already have that, the thing is, it only works for the player's blocks, not everything else... so time to add that.
