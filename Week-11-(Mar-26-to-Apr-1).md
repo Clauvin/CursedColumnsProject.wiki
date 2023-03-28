@@ -23,3 +23,8 @@ Done, and now, block gravity. Or better, block gravity, after lunch.
 ## Still Mar 28
 
 Ok, block gravity... we already have that, the thing is, it only works for the player's blocks, not everything else... so time to add that.
+
+Done, and testing too. Tomorrow (hopefully): https://github.com/Clauvin/CursedColumnsProject/issues/18
+
+**Time Working:** 45 minutes;
+**Procastinating:** 15 minutes.
