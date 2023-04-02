@@ -13,7 +13,7 @@ Match-4 - Match-3 x 2;
 Match-5 - Match-3 x 4;
 Match-6 (very hard but possible) - Match-3 x 8;
 
-Ok, score added, only needs testing. And oh my God I will have to fix the UI later -_- It does not scale correctly with the rest of the game.
+Ok, score added, only needs testing. And oh my God I will have to fix the UI later -_- It does not scale correctly with the rest of the game. But first, improving the Unity editor UI, let's go.
 
-**Time Working:** 1 hour;
+**Time Working:** 2 hours;
 **Procastinating:** 0 minutes.
