@@ -31,3 +31,5 @@ And back, for the time that I have to program.
 Ok, the thing is, how the gravity recursiveness will work? Well, as the game is so far, the gravity-after-match code should be called... well, after matches. So I have to know if a match happened, if it did, then it's blocks will be erased, if they were erased, we should have a recursion.
 
 And done. Next, today: polish the player input - will have to play some similar games to get references for that.
+
+Time Working: 1 hour; Procastinating: 15 minutes.
