@@ -32,4 +32,4 @@ Ok, the thing is, how the gravity recursiveness will work? Well, as the game is 
 
 And done. Next, today: polish the player input - will have to play some similar games to get references for that.
 
-Time Working: 1 hour; Procastinating: 15 minutes.
+**Time Working:** 1 hour; **Procastinating:** 15 minutes.
