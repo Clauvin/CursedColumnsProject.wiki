@@ -33,3 +33,15 @@ Ok, the thing is, how the gravity recursiveness will work? Well, as the game is 
 And done. Next, today: polish the player input - will have to play some similar games to get references for that.
 
 **Time Working:** 1 hour; **Procastinating:** 15 minutes.
+
+## Apr 08
+
+And today didn't happen.
+
+So... change of plans. Yes, I will finish this game, but no, I'm not going to finish as I intended. The original plan was to make a well written Columns game, with a plus in terms of extra obstacles for the player to face. But that's going to take a hell of an extra time that I don't have, given the circunstances.
+
+In this case, what I'm going to do is polish: improve the player input, add an increase of difficulty, add some menu controls, add some free art assets and that's it. Then, remove from public view some old projects that aren't helping.
+
+THEN, I'm going to start a new project with the focus of trying new things, learning new stuff.
+
+And of course I'm not going to program today -_- Tomorrow, sure, not today.
