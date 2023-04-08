@@ -36,7 +36,7 @@ And done. Next, today: polish the player input - will have to play some similar 
 
 ## Apr 08
 
-And today didn't happen.
+And "today" didn't happen.
 
 So... change of plans. Yes, I will finish this game, but no, I'm not going to finish as I intended. The original plan was to make a well written Columns game, with a plus in terms of extra obstacles for the player to face. But that's going to take a hell of an extra time that I don't have, given the circunstances.
 
