@@ -18,3 +18,14 @@ Hm, also, sending a block down is NOT automatically making it activate the match
 Back to fixing random gravity checks. Ok, done - while we still have some time discrepancy when a block shows up, now the player can't accidentally make blocks fall down all the way. More playing for tests.
 
 The discrepancy will be fixed later.
+
+Next: raise of difficulty... after some minutes. But basically the idea here is to increase the game speed - I won't be adding the cursed blocks, at least by now. Let's see.
+
+*facepalm* Great, I forgot where I left the game bible. -_-
+
+Right, so. -__________________- Let's make something simple by now...
+
+And ok, values are in, tomorrow I'm going to make them be properly used (and refactor the code a bit).
+
+**Time Working:** 3 hours;
+**Procastinating:** 15 minutes.
