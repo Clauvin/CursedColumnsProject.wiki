@@ -29,3 +29,18 @@ And ok, values are in, tomorrow I'm going to make them be properly used (and ref
 
 **Time Working:** 3 hours;
 **Procastinating:** 15 minutes.
+
+## April 15
+
+Ok, difficulty system is in but... I found a very weird bug where delayAfterMatchDiffValues starts with 11 values but then is initialized to 12 values?
+
+Right, fixed, it was a typo. Things to fix:
+
+* Have to add an difficulty UI;
+* I shouldn't set up update checks for player inputs randomly, I should give one to the player and THEN start the delay count;
+* I REALLY should stop using static variables for the DataManager.
+
+
+
+**Time Working:** 2 hours;
+**Procastinating:** 15 minutes.
