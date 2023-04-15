@@ -40,7 +40,9 @@ Right, fixed, it was a typo. Things to fix:
 * I shouldn't set up update checks for player inputs randomly, I should give one to the player and THEN start the delay count;
 * I REALLY should stop using static variables for the DataManager.
 
+Added the difficulty UI, and fixed some bugs regarding it.
 
+Now, the update checks - horizontal and vertical movement solved, now have to fix the cycling. Should do this tomorrow.
 
-**Time Working:** 2 hours;
-**Procastinating:** 15 minutes.
+**Time Working:** 3 hours;
+**Procastinating:** 22 minutes.
