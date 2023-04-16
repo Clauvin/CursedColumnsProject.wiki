@@ -13,5 +13,7 @@ Both static variables changed to not be static anymore. Now some refactoring...
 
 ...done. That said, I really need to make my life easier with the Unity Editor, so.
 
+Awesome, the Unity Editor does not have a way to easily show up Lists. -________________________________-
+
 **Time Working:** 3 hours;
 **Procastinating:** 0 minutes.
