@@ -15,5 +15,7 @@ Both static variables changed to not be static anymore. Now some refactoring...
 
 Awesome, the Unity Editor does not have a way to easily show up Lists, or Arrays. -________________________________-
 
+Solved it :D And that's it for today. On Tuesday, researching something new to learn and add to the project.
+
 **Time Working:** 3 hours;
 **Procastinating:** 0 minutes.
