@@ -19,3 +19,16 @@ Solved it :D And that's it for today. On Tuesday, researching something new to l
 
 **Time Working:** 3 hours;
 **Procastinating:** 0 minutes.
+
+## April 18
+
+Ok, what should I add? Better to focus later on the Unity editor.
+
+And now, test polish.
+
+Version 0.3 works. :)
+
+MAAAAYBE I'm going to add those extra features, but let's be honest, polish will take some damn time.
+
+**Time Working:** 1 hour;
+**Procrastinating:** 0 minutes.
