@@ -1,0 +1,20 @@
+# Week 19
+
+## May 30
+
+Buttons for the game over screen, let's go. Done, game over screen is working. And now...
+
+Adding sound and music volumes would be great but look, I don't have music and sound effects yet. So... time to find music and sfx, then checking which will be a good way to add them.
+
+SFX: 
+* button press;
+* block fall;
+* match-3 - with chains 0 to 6;
+* reached game over
+
+Music:
+* main menu music;
+* game music;
+
+**Time Working:** 2 hours.
+**Procastinating:** 30 minutes.
