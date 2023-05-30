@@ -16,5 +16,5 @@ Music:
 * main menu music;
 * game music;
 
-**Time Working:** 2 hours.
-**Procastinating:** 30 minutes.
+**Time Working:** 1 hour 30 minutes.
+**Procastinating:** 1 hour. (-___________- never again)
