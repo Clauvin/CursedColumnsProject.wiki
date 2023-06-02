@@ -34,3 +34,7 @@ SFX:
 * reached game over
 
 SFX found, just have to edit, but first have to add proper code to load and call SFX.
+Ok, sound system prototype works. My problem now is making it work without an object that has the sound, but that's workable.
+
+**Time Working:** 2 hour 20 minutes.
+**Procastinating:** 40 minutes (better than before, but still -__-)
