@@ -21,4 +21,16 @@ Music:
 
 ## June 2
 
-Ok, music and SFX, let's do it.
+Ok, music and SFX, let's do it. Updating my list...
+
+SFX: 
+* move left without collision;
+* move right without collision;
+* move left with collision;
+* move right with collision;
+* drop down block;
+* block falls naturally on the ground;
+* match-3 - with chains 0 to 6;
+* reached game over
+
+SFX found, just have to edit, but first have to add proper code to load and call SFX.
