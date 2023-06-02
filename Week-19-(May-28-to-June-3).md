@@ -18,3 +18,7 @@ Music:
 
 **Time Working:** 1 hour 30 minutes.
 **Procastinating:** 1 hour. (-___________- never again)
+
+## June 2
+
+Ok, music and SFX, let's do it.
